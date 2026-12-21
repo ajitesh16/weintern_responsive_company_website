@@ -4,7 +4,8 @@ A modern, responsive, multi-page travel agency website developed as
 **WeIntern Full Stack Development --- Week 2, Task 1**.
 
 > **Live Demo:**
-> https://ajitesh16.github.io/weintern_responsive_company_website/\
+> https://ajitesh16.github.io/weintern_responsive_company_website
+
 > **GitHub Repository:**
 > https://github.com/ajitesh16/weintern_responsive_company_website
 
