@@ -139,6 +139,6 @@ social destinations before using the site for a real business.
 
 ------------------------------------------------------------------------
 
-Developed as an internship assignment demonstrating multi-page website
+*Developed as an internship assignment demonstrating multi-page website
 development, responsive design, navigation and basic frontend form
-validation.
+validation.*
